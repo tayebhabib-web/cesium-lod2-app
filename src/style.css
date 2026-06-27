@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#cesiumContainer {
+  height: 100vh;
+  width: 100%;
+}
+
+#toolbar {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+#toolbar button {
+  margin-right: 10px;
+  padding: 5px 8px;
+}
